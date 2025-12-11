@@ -1,0 +1,78 @@
+/* ====== Layout Utama ====== */
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+    background: linear-gradient(90deg, #9AC3FF, #004AAD);
+}
+
+/* ====== Kotak Profil ====== */
+.profile-container {
+    width: 420px;
+    background-color: #e8f3ff;
+    padding: 35px;
+    border-radius: 15px;
+    border: 2px solid #b8d9ff;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+    text-align: left;
+}
+
+/* ====== Foto Profil ====== */
+.profile-img {
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+    margin: 0 auto 20px;
+}
+
+/* ====== Judul ====== */
+.profile-title {
+    font-size: 22px;
+    font-weight: 700;
+    color: #0a3d73;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+/* ====== Biodata ====== */
+.profil-info {
+    font-size: 15px;
+    color: #06335b;
+    line-height: 1.8;
+}
+
+/* Label kiri sejajar */
+.info-row {
+    display: flex;
+    margin-bottom: 6px;
+}
+
+.info-label {
+    width: 120px;
+    font-weight: 600;
+    color: #0a3d73;
+}
+
+/* ====== Tombol ====== */
+.btn-group a {
+    display: inline-block;
+    background-color: #76baff;
+    color: #fff;
+    padding: 10px 22px;
+    border-radius: 8px;
+    font-size: 14px;
+    margin-top: 18px;
+    text-decoration: none;
+    transition: 0.2s ease-in-out;
+    margin-right: 10px;
+}
+
+.btn-group a:hover {
+    background-color: #4c9df3;
+    transform: scale(1.05);
+}

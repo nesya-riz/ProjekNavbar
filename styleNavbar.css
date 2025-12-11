@@ -1,0 +1,78 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+    background: linear-gradient(135deg, #9AC3FF, #004AAD);
+}
+
+/* Kotak Profil */
+.profile-container {
+    width: 420px;
+    background: linear-gradient(145deg, #f0f8ff, #d9edff); 
+    padding: 40px 35px; 
+    border-radius: 20px; 
+    border: 2px solid #a6c8ff; 
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2), inset 0 -3px 10px rgba(255,255,255,0.4); 
+    text-align: left;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/*  Foto Profil */
+.profile-img {
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+    margin: 0 auto 20px;
+}
+
+/*  Judul */
+.profile-title {
+    font-size: 22px;
+    font-weight: 700;
+    color: #0a3d73;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+/* Biodata */
+.profil-info {
+    font-size: 15px;
+    color: #06335b;
+    line-height: 1.8;
+}
+
+/* Label kiri sejajar */
+.info-row {
+    display: flex;
+    margin-bottom: 6px;
+}
+
+.info-label {
+    width: 120px;
+    font-weight: 600;
+    color: #0a3d73;
+}
+
+/* Tombol  */
+.btn-group a {
+    display: inline-block;
+    background: linear-gradient(90deg, #9AC3FF, #004AAD);
+    color: #fff;
+    padding: 10px 22px;
+    border-radius: 8px;
+    font-size: 14px;
+    margin-top: 18px;
+    text-decoration: none;
+    transition: 0.2s ease-in-out;
+    margin-right: 10px;
+}
+
+.btn-group a:hover {
+    background-color: #4c9df3;
+    transform: scale(1.05);
+}
